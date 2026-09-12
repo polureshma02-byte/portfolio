@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: "Times New Roman", Times, "Playfair Display", Georgia, serif;
+    --bg-cream: #F7F4EE;
+    --bg-cream-alt: #EFECE4;
+    --text-black: #121316;
+    --text-ash: #2A2E33;
+    --color-ash-dark: #121316;
+    --color-ash-light: #33373D;
+    --color-cream-card: #FAF7F2;
+    --color-white: #FFFFFF;
+  }
+
+  body {
+    font-family: var(--font-serif);
+    transition: background-color 0.3s ease, color 0.3s ease;
+    color: #121316;
+  }
+
+  html:not(.dark) body {
+    color: #121316 !important;
+  }
+
+  html:not(.dark) h1, 
+  html:not(.dark) h2, 
+  html:not(.dark) h3, 
+  html:not(.dark) h4, 
+  html:not(.dark) h5, 
+  html:not(.dark) h6 {
+    color: #121316 !important;
+  }
+
+  h1, h2, h3, h4, h5, h6, p, span, a, button, input, textarea, div {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Custom Outlined Typography Effect like Han Nguyen Layout */
+.text-outline-light {
+  -webkit-text-stroke: 1.5px rgba(18, 19, 22, 0.25);
+  color: transparent;
+}
+
+.text-outline-dark {
+  -webkit-text-stroke: 1.5px rgba(247, 244, 238, 0.25);
+  color: transparent;
+}
+
+.text-outline-bold-light {
+  -webkit-text-stroke: 2px #121316;
+  color: transparent;
+}
+
+.text-outline-bold-dark {
+  -webkit-text-stroke: 2px #F7F4EE;
+  color: transparent;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #3A3F42;
+  border-radius: 4px;
+}
+
+/* Print styles for Resume */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+}
+
